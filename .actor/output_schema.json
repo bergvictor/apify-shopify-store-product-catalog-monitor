@@ -1,17 +1,19 @@
 {
-  "actorSpecification": 1,
-  "title": "Shopify Catalog Monitor Output",
-  "type": "object",
+  "actorOutputSchemaVersion": 1,
+  "title": "Shopify Store Product, Price, Discount & Stock Output",
+  "description": "Structured JSON items for every extracted Shopify product in the default dataset (pricing, compareAtPrice, discountPct, stock availability, variant SKUs, and tags), plus a run summary in the default key-value store.",
   "properties": {
-    "overview": {
+    "products": {
       "type": "string",
-      "title": "Run Summary",
-      "template": "{{links.apiDefaultKeyValueStoreUrl}}/records/OUTPUT"
-    },
-    "dataset": {
-      "type": "string",
-      "title": "Extracted Products Dataset",
+      "title": "Extracted Shopify products",
+      "description": "Dataset items containing store, productId, title, handle, url, vendor, productType, currency, price, compareAtPrice, discountPct, inStock, availableVariants, totalVariants, skus, and timestamps.",
       "template": "{{links.apiDefaultDatasetUrl}}/items"
+    },
+    "summary": {
+      "type": "string",
+      "title": "Run summary",
+      "description": "OUTPUT record with stores, okStores, failedStores, and productsPushed counts.",
+      "template": "{{links.apiDefaultKeyValueStoreUrl}}/records/OUTPUT"
     }
   }
 }
