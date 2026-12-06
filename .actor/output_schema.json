@@ -1,0 +1,17 @@
+{
+  "actorSpecification": 1,
+  "title": "Shopify Catalog Monitor Output",
+  "type": "object",
+  "properties": {
+    "overview": {
+      "type": "string",
+      "title": "Run Summary",
+      "template": "{{links.apiDefaultKeyValueStoreUrl}}/records/OUTPUT"
+    },
+    "dataset": {
+      "type": "string",
+      "title": "Extracted Products Dataset",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    }
+  }
+}

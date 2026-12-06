@@ -1,0 +1,50 @@
+{
+  "title": "Shopify Product, Price & Stock Scraper Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "storeUrls": {
+      "title": "Shopify Store or Collection URLs",
+      "type": "array",
+      "description": "List of Shopify store domains or collection URLs (e.g. 'allbirds.com', 'https://www.gymshark.com/collections/all').",
+      "editor": "stringList",
+      "prefill": ["https://www.allbirds.com", "https://www.tentree.com"]
+    },
+    "maxProductsPerStore": {
+      "title": "Max products per store",
+      "type": "integer",
+      "description": "Maximum number of products to extract per store (1 to 5000).",
+      "default": 100,
+      "minimum": 1,
+      "maximum": 5000
+    },
+    "inStockOnly": {
+      "title": "In-stock products only",
+      "type": "boolean",
+      "description": "When enabled, returns only products with at least one available variant.",
+      "default": false
+    },
+    "onSaleOnly": {
+      "title": "Discounted / on-sale products only",
+      "type": "boolean",
+      "description": "When enabled, returns only products where compareAtPrice > price.",
+      "default": false
+    },
+    "searchQuery": {
+      "title": "Keyword filter (optional)",
+      "type": "string",
+      "description": "Optional case-insensitive substring match against title, vendor, productType, or tags.",
+      "editor": "textfield",
+      "default": ""
+    },
+    "concurrency": {
+      "title": "Concurrent stores",
+      "type": "integer",
+      "description": "How many stores to scrape in parallel (1 to 15).",
+      "default": 5,
+      "minimum": 1,
+      "maximum": 15
+    }
+  },
+  "required": ["storeUrls"]
+}

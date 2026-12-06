@@ -1,0 +1,52 @@
+{
+  "actorSpecification": 1,
+  "fields": {
+    "type": "object",
+    "properties": {
+      "store": { "type": "string" },
+      "productId": { "type": "integer" },
+      "title": { "type": "string" },
+      "handle": { "type": "string" },
+      "url": { "type": "string" },
+      "vendor": { "type": "string" },
+      "productType": { "type": "string" },
+      "tags": { "type": "array", "items": { "type": "string" } },
+      "currency": { "type": ["string", "null"] },
+      "price": { "type": ["number", "null"] },
+      "compareAtPrice": { "type": ["number", "null"] },
+      "minPrice": { "type": ["number", "null"] },
+      "maxPrice": { "type": ["number", "null"] },
+      "discountPct": { "type": "number" },
+      "inStock": { "type": "boolean" },
+      "availableVariants": { "type": "integer" },
+      "totalVariants": { "type": "integer" },
+      "skus": { "type": "array", "items": { "type": "string" } },
+      "imageUrl": { "type": ["string", "null"] },
+      "imageCount": { "type": "integer" },
+      "publishedAt": { "type": ["string", "null"] },
+      "updatedAt": { "type": ["string", "null"] }
+    }
+  },
+  "views": {
+    "overview": {
+      "title": "Shopify Products, Prices & Stock",
+      "transformation": {
+        "fields": ["store", "title", "vendor", "currency", "price", "compareAtPrice", "discountPct", "inStock", "availableVariants", "totalVariants", "url"]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "store": { "label": "Store", "format": "text" },
+          "title": { "label": "Product", "format": "text" },
+          "vendor": { "label": "Vendor", "format": "text" },
+          "currency": { "label": "Currency", "format": "text" },
+          "price": { "label": "Price", "format": "number" },
+          "compareAtPrice": { "label": "Compare At", "format": "number" },
+          "discountPct": { "label": "Discount %", "format": "number" },
+          "inStock": { "label": "In Stock", "format": "boolean" },
+          "url": { "label": "URL", "format": "link" }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "actorSpecification": 1,
+  "name": "shopify-store-product-catalog-monitor",
+  "title": "Shopify Store Product, Price, Discount & Stock Scraper (Fast / MCP)",
+  "description": "Fast zero-proxy Shopify product catalog, live pricing, discount %, SKU, and stock availability scraper for e-commerce monitoring, repricing, n8n workflows, and AI/MCP agents. Scans /products.json and collections in seconds at $0.001 per product.",
+  "version": "1.0",
+  "buildTag": "latest",
+  "minMemoryMbytes": 256,
+  "maxMemoryMbytes": 4096,
+  "defaultMemoryMbytes": 512,
+  "dockerfile": "../Dockerfile",
+  "dockerContextDir": "../",
+  "readme": "../README.md",
+  "input": "./input_schema.json",
+  "output": "./output_schema.json",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  }
+}
