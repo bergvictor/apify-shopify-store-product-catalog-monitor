@@ -2,6 +2,8 @@
 
 Zero-proxy, sub-2-second **Shopify store product catalog, live pricing, discount %, SKU, and stock availability scraper** built for e-commerce competitor monitoring, automated repricing, n8n/Make workflows, and AI shopping agents via Model Context Protocol (MCP).
 
+> **Try 1 Shopify store free in your browser (zero signup):** [vimplement-tools.pages.dev/shopify-inspector/](https://vimplement-tools.pages.dev/shopify-inspector/) — or browse all [10 free live browser checkers](https://vimplement-tools.pages.dev), then run bulk catalog, discount & stock monitoring here.
+
 ## Why use this Shopify Scraper?
 - **No headless browser or proxy burn** — Queries Shopify storefront JSON endpoints directly using concurrent async HTTP with automatic `429` rate-limit backoff.
 - **Instant price & discount tracking** — Extracts `price`, `compareAtPrice`, `minPrice`, `maxPrice`, calculated `discountPct`, and store `currency`.
@@ -88,4 +90,5 @@ This Actor targets standard Shopify storefronts exposing `/products.json` (which
 - [Career Site Job Scraper](https://apify.com/vimplement/career-site-jobs) — Direct ATS career page job extractor.
 - [AI Search (GEO) & llms.txt Readiness Auditor](https://apify.com/vimplement/ai-search-geo-llms-txt-readiness-auditor) — Audit `robots.txt` AI bots (`GPTBot`, `ClaudeBot`, `PerplexityBot`), `/llms.txt`, `sitemap.xml`, Schema.org & 0–100 GEO score (`$5/1k`).
 - [Podcast Host Email, RSS Feed & Episode Scraper](https://apify.com/vimplement/podcast-rss-host-email-episode-scraper) — Zero-proxy Apple Podcasts & RSS host `<itunes:email>`, active status, sponsors, MP3 & transcripts (`$5/1k`).
-- [Free n8n Workflows & Claude/Cursor MCP Configs](https://github.com/bergvictor/vimplement-mcp-toolkit) — Copy-paste MCP server setup & 5 importable n8n JSON templates for all 9 Actors.
+- [Free n8n Workflows & Claude/Cursor MCP Configs](https://github.com/bergvictor/vimplement-mcp-toolkit) — Ready-to-import n8n workflows & MCP configs for all 14 zero-proxy Actors.
+- [10 Free Live Browser Checkers](https://vimplement-tools.pages.dev) — Zero-signup browser checkers across all vimplement data tools.
