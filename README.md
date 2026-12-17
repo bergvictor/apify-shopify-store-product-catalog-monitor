@@ -1,8 +1,43 @@
 # Shopify Store Product, Price, Discount & Stock Scraper (Fast / n8n / MCP)
 
-Zero-proxy, sub-2-second **Shopify store product catalog, live pricing, discount %, SKU, and stock availability scraper** built for e-commerce competitor monitoring, automated repricing, n8n/Make workflows, and AI shopping agents via Model Context Protocol (MCP).
+Zero-proxy, sub-2-second **Shopify store product catalog, live pricing, discount %, SKU, and stock availability scraper** built for e-commerce competitor monitoring, automated repricing, n8n/Make workflows, and AI shopping agents via **Model Context Protocol (MCP)** — priced at **`$1 / 1,000` products** (`$0.001/product`, `$0/mo` minimum).
 
-> **Try 1 Shopify store free in your browser (zero signup):** [vimplement-tools.pages.dev/shopify-inspector/](https://vimplement-tools.pages.dev/shopify-inspector/) — or browse all [20 Free Live Browser Tools](https://vimplement-tools.pages.dev), then run bulk catalog, discount & stock monitoring here.
+> **Try free & compare before you automate:**
+> - **Free Live Browser Checker (zero signup):** [Free Shopify Store Product, Price & Stock Inspector](https://vimplement-tools.pages.dev/shopify-inspector/)
+> - **BOFU Comparison & Guide:** [B2B Lead Enrichment & RAG API Suite](https://vimplement-tools.pages.dev/b2b-lead-enrichment-rag-api/) · [Claude Code MCP Data APIs Guide](https://vimplement-tools.pages.dev/guides/claude-code-mcp-data-apis/)
+> - **Ecosystem & Setup:** [22 Free Tools](https://vimplement-tools.pages.dev) · [22 MIT n8n Workflows](https://vimplement-tools.pages.dev/n8n-templates/) · [22 Live APIs](https://apify.com/vimplement) · [Done-For-You 48h Pipeline Setup (`$299` flat)](https://vimplement-tools.pages.dev/dfy-setup/)
+
+## Why Use This API vs Koala Inspector, Particl & Prisync
+
+| Feature | This Actor (`vimplement`) | Koala Inspector (`$22/mo`) | Particl (`$250–$1,000/mo`) | Prisync (`$99–$399/mo`) |
+| --- | --- | --- | --- | --- |
+| **Pricing** | **`$1 / 1,000` products** (`$0.001/product`, `$0/mo`) | `$22/mo` (220 tokens, up to 50 shops) | `$250–$1,000/mo` (5–10+ competitors) | `$99–$399/mo` (100–5,000 SKUs) |
+| **Delivery Mode** | **Zero-proxy async HTTP API (512 MB RAM)** | Chrome extension (manual UI) | Web dashboard & CSV exports | SaaS portal (API is paid add-on) |
+| **Live Price & Stock** | **`price`, `compareAtPrice`, `discountPct`, `inStock`, SKUs** | Store overview & product list | Tracked brand benchmarks | Scheduled competitor price checks |
+| **Pre-Billing Filters** | **`inStockOnly`, `onSaleOnly`, `searchQuery`, `/collections/*`** | Token-based per lookup | Fixed tracked competitor quota | Fixed SKU tier quota |
+| **Failed / Blocked Stores** | **`$0` product charge** | Token / plan quota | Flat monthly fee | Flat monthly fee |
+| **MCP + n8n Native** | **Yes** (Official MCP Registry + MIT n8n workflows) | No | No | REST API (+20% plan fee) |
+
+## 10-Second Claude Code / Cursor MCP Setup
+
+Add this to Claude Desktop, Claude Code, Cursor, VS Code, or Windsurf (or generate multi-Actor configs at **[vimplement-tools.pages.dev/mcp-server/](https://vimplement-tools.pages.dev/mcp-server/)**):
+
+```json
+{
+  "mcpServers": {
+    "shopify-catalog-monitor": {
+      "type": "http",
+      "url": "https://mcp.apify.com/?actors=vimplement/shopify-store-product-catalog-monitor",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+- **n8n Synchronous Endpoint:** `POST https://api.apify.com/v2/acts/vimplement~shopify-store-product-catalog-monitor/run-sync-get-dataset-items`
+- **Done-For-You 48h E-Commerce Pipeline (`$299` flat):** [Get competitor price, discount & stock alerts wired into Slack, Sheets, HubSpot, or n8n](https://vimplement-tools.pages.dev/dfy-setup/) — `$0` retainer.
 
 ## Why use this Shopify Scraper?
 - **No headless browser or proxy burn** — Queries Shopify storefront JSON endpoints directly using concurrent async HTTP with automatic `429` rate-limit backoff.
@@ -64,10 +99,6 @@ Content-Type: application/json
 }
 ```
 
-## Quickstart: AI Agents (Apify MCP Server)
-Connect directly to Claude Desktop, Cursor, or any MCP client:
-- Server URL: `https://mcp.apify.com/?actors=vimplement/shopify-store-product-catalog-monitor`
-
 ## Fair Pay-Per-Event Pricing
 - **`$0.001` per extracted product** (`$1.00` per 1,000 products)
 - **`$0.001` Actor start fee**
@@ -82,15 +113,17 @@ This Actor targets standard Shopify storefronts exposing `/products.json` (which
 
 ## Official Global MCP Registry & Interactive Setup Hubs
 
-Connect this Actor alongside all **22 Zero-Proxy Apify APIs** in seconds:
+Connect this Actor alongside all **22 Live APIs** in seconds:
 
-- **Official Global MCP Registry:** [`io.github.bergvictor/vimplement-mcp-toolkit`](https://registry.modelcontextprotocol.io/v0/servers?search=vimplement) — live listing in the official Model Context Protocol Registry.
-- **Interactive MCP Config Generator:** [vimplement-tools.pages.dev/mcp-server/](https://vimplement-tools.pages.dev/mcp-server/) — 1-click copy configs for Claude Desktop, Cursor, VS Code, Windsurf, and n8n.
-- **21 Free Importable n8n Workflows:** [vimplement-tools.pages.dev/n8n-templates/](https://vimplement-tools.pages.dev/n8n-templates/) — 1-click copy or download ready-to-import JSON templates (also on [GitHub](https://github.com/bergvictor/vimplement-mcp-toolkit)).
-- **20 Free Live Browser Tools:** [vimplement-tools.pages.dev](https://vimplement-tools.pages.dev) — zero-signup browser tools including our [Live Shopify Store Inspector](https://vimplement-tools.pages.dev/shopify-inspector/).
+- **Official Global MCP Registry (`v1.22.0`):** [`io.github.bergvictor/vimplement-mcp-toolkit`](https://registry.modelcontextprotocol.io/v0/servers?search=vimplement) — live listing in the official Model Context Protocol Registry.
+- **Interactive MCP Config Generator:** [vimplement-tools.pages.dev/mcp-server/](https://vimplement-tools.pages.dev/mcp-server/) — 1-click copy configs for Claude Desktop, Claude Code, Cursor, VS Code, Windsurf, and n8n.
+- **22 Free MIT n8n Workflows:** [vimplement-tools.pages.dev/n8n-templates/](https://vimplement-tools.pages.dev/n8n-templates/) — 1-click copy or download ready-to-import JSON templates (also on [GitHub](https://github.com/bergvictor/vimplement-mcp-toolkit)).
+- **22 Free Live Browser Tools:** [vimplement-tools.pages.dev](https://vimplement-tools.pages.dev) — zero-signup live checkers including our [Free Shopify Store Inspector](https://vimplement-tools.pages.dev/shopify-inspector/).
 - **Done-For-You 48h Pipeline Setup (`$299` flat):** [Book a custom Slack / HubSpot / Clay / n8n setup](https://vimplement-tools.pages.dev/dfy-setup/) — live in 48 hours, fixed price, no retainers.
 
-## More Fast Zero-Proxy APIs by vimplement (22 Total)
+---
+
+### More Fast Zero-Proxy APIs by Victor (`vimplement` — 22 Live APIs)
 - [Website Contact, Ad Pixel & Tech Stack Enricher](https://apify.com/vimplement/website-contact-pixel-tech-enricher) — B2B emails, phones, ad pixels & tech stack (`$5/1k`).
 - [B2B Email Verifier: MX, SPF, DMARC & Provider Check](https://apify.com/vimplement/b2b-email-mx-smtp-deliverability-verifier) — Verify cold email lists with Google/M365/Proofpoint detection (`$3/1k`).
 - [Norway Brreg B2B Company & CEO Registry Scraper](https://apify.com/vimplement/norway-brreg-company-lead-registry-scraper) — Official Norwegian companies, new startups & CEO roles (`$5/1k`).
@@ -100,4 +133,4 @@ Connect this Actor alongside all **22 Zero-Proxy Apify APIs** in seconds:
 - [Career Site Job Scraper](https://apify.com/vimplement/career-site-jobs) — Direct ATS career page job extractor.
 - [AI Search (GEO) & llms.txt Readiness Auditor](https://apify.com/vimplement/ai-search-geo-llms-txt-readiness-auditor) — Audit `robots.txt` AI bots (`GPTBot`, `ClaudeBot`, `PerplexityBot`), `/llms.txt`, `sitemap.xml`, Schema.org & 0–100 GEO score (`$5/1k`).
 - [Podcast Host Email, RSS Feed & Episode Scraper](https://apify.com/vimplement/podcast-rss-host-email-episode-scraper) — Zero-proxy Apple Podcasts & RSS host `<itunes:email>`, active status, sponsors, MP3 & transcripts (`$5/1k`).
-- [Browse all 22 Zero-Proxy Apify APIs](https://apify.com/vimplement) — E-commerce, B2B lead gen, ATS jobs, PDF/OCR Markdown, SEC Form 13F/4/D, USASpending, SAM.gov, Federal Register, OpenFDA, EU TED & ClinicalTrials.
+- [Browse all 22 Zero-Proxy Apify APIs](https://apify.com/vimplement) — E-commerce, B2B lead gen, ATS jobs, PDF/OCR Markdown, SEC EDGAR, CISA KEV, USASpending, SAM.gov, Federal Register, OpenFDA, EU TED & ClinicalTrials.
