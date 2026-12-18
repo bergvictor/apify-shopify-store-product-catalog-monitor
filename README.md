@@ -1,5 +1,8 @@
 # Shopify Store Product, Price, Discount & Stock Scraper (Fast / n8n / MCP)
 
+[![Watch 45s Live Demo on YouTube](https://img.youtube.com/vi/g1dDGvcyehY/maxresdefault.jpg)](https://youtu.be/g1dDGvcyehY)
+> **Watch the live walkthrough:** [Shopify Store Product, Price, Discount & Stock Scraper ($1/1k | n8n + MCP Demo)](https://youtu.be/g1dDGvcyehY)
+
 Zero-proxy, sub-2-second **Shopify store product catalog, live pricing, discount %, SKU, and stock availability scraper** built for e-commerce competitor monitoring, automated repricing, n8n/Make workflows, and AI shopping agents via **Model Context Protocol (MCP)** — priced at **`$1 / 1,000` products** (`$0.001/product`, `$0/mo` minimum).
 
 > **Try free & compare before you automate:**
