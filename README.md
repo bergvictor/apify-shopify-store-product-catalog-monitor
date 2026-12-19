@@ -7,6 +7,7 @@ Zero-proxy, sub-2-second **Shopify store product catalog, live pricing, discount
 
 > **Try free & compare before you automate:**
 > - **Free Live Browser Checker (zero signup):** [Free Shopify Store Product, Price & Stock Inspector](https://vimplement-tools.pages.dev/shopify-inspector/)
+> - **Zero-Setup Competitor Dashboard:** Want a browser dashboard with saved multi-currency price, discount & stockout diffs? Try **[StoreWatch](https://storewatch-app.pages.dev)** (2 stores free).
 > - **BOFU Comparison & Guide:** [B2B Lead Enrichment & RAG API Suite](https://vimplement-tools.pages.dev/b2b-lead-enrichment-rag-api/) · [Claude Code MCP Data APIs Guide](https://vimplement-tools.pages.dev/guides/claude-code-mcp-data-apis/)
 > - **Ecosystem & Setup:** [22 Free Tools](https://vimplement-tools.pages.dev) · [22 MIT n8n Workflows](https://vimplement-tools.pages.dev/n8n-templates/) · [22 Live APIs](https://apify.com/vimplement) · [Done-For-You 48h Pipeline Setup (`$299` flat)](https://vimplement-tools.pages.dev/dfy-setup/)
 
